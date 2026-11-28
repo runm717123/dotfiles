@@ -39,6 +39,7 @@
     dotnet-sdk_10
     k6
     bubblewrap
+    go_1_27
   ];
 
 
