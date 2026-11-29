@@ -61,6 +61,7 @@
   imports = [
     ./setups/git.nix
     ./setups/nvim.nix
+    ./setups/yazi.nix
     ./setups/bash.nix
     ./setups/fish.nix
     ./setups/postgresql.nix
